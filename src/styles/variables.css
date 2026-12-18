@@ -1,0 +1,66 @@
+:root {
+  /* Paleta principal da Landing Page (Tema claro) */
+  --bg-main: #F8FAF7;
+  --bg-alt: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --header-bg: rgba(248, 250, 247, 0.9);
+  --header-border: rgba(226, 234, 227, 0.95);
+  --green-primary: #16C85A;
+  --green-vibrant: #39E75F;
+  --green-soft: #E4F9E9;
+  --green-dark: #126B38;
+  --text-main: #17251B;
+  --text-secondary: #5C6B61;
+  --border-color: #E2EAE3;
+
+  /* Gradientes de seção */
+  --hero-gradient: radial-gradient(circle at 80% 25%, rgba(57, 231, 95, 0.16) 0%, rgba(248, 250, 247, 0) 55%);
+  --store-gradient: linear-gradient(180deg, #F0FAF2 0%, #FFFFFF 100%);
+  --roadmap-gradient: linear-gradient(180deg, #F8FAF7 0%, #EFF7F0 50%, #F8FAF7 100%);
+  --final-gradient: radial-gradient(circle at 50% 0%, rgba(57, 231, 95, 0.22) 0%, #E4F9E9 55%, #F8FAF7 100%);
+  --highlight-card-bg: linear-gradient(145deg, #FFFFFF 0%, #E4F9E9 100%);
+  --connector-inactive: #CBE5D0;
+  --connector-active: #16C85A;
+
+  /* Status Badges */
+  --status-done-bg: #E4F9E9;
+  --status-done-color: #126B38;
+  --status-progress-bg: #FEF6E0;
+  --status-progress-color: #9A6B00;
+  --status-future-bg: #F1F5F2;
+  --status-future-color: #4E5D52;
+
+  /* Pill do Roadmap */
+  --pill-bg: #E4F9E9;
+  --pill-color: #126B38;
+  --pill-border: rgba(22, 200, 90, 0.3);
+
+  /* Tokens oficiais do EBD 2.0 (aplicados dentro dos mockups 3D) */
+  --ebd-primary: #003366;
+  --ebd-primary-dark: #002244;
+  --ebd-secondary: #006633;
+  --ebd-bg: #F5F5F0;
+  --ebd-surface: #FFFFFF;
+  --ebd-border: #CFCFC8;
+  --ebd-text: #333333;
+  --ebd-text-muted: #595954;
+  --ebd-gold: #A67C00;
+  --ebd-silver: #6B7280;
+  --ebd-bronze: #B45309;
+  --ebd-soft-blue: #E8EEF5;
+  --ebd-soft-gold: #FFFDF2;
+  --ebd-avatar-border: #FFFFFF;
+
+  --shadow-sm: 0 4px 16px rgba(18, 107, 56, 0.05);
+  --shadow-md: 0 12px 32px rgba(18, 107, 56, 0.09);
+  --shadow-lg: 0 24px 60px rgba(18, 107, 56, 0.14);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-full: 999px;
+
+  --font-display: 'Plus Jakarta Sans', 'Montserrat', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-app: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
