@@ -39,7 +39,9 @@ export const FinalSection: React.FC = () => {
           {projectInfo.finalSubtitle}
         </p>
 
-        <Button href="#inicio" variant="primary">
+        <Button
+          variant="primary"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
           <ArrowUp size={18} />
           Voltar ao início
         </Button>
